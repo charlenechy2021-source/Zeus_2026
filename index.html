@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zeus | Deals for shoppers in Namibia</title>
+  <meta name="description" content="Hand-picked fashion, beauty, electronics and home deals for shoppers in Namibia. Some links are affiliate links.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#products">Skip to products</a>
+
+  <!-- Disclosure banner: shown at the very top so it is easy to see -->
+  <div class="disclosure-bar" role="note">
+    Some links on this site are affiliate links. If you buy through them, we may earn a
+    commission at no extra cost to you.
+    <a href="disclosure.html">Read the full disclosure</a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="bolt" aria-hidden="true">⚡</span>
+      <span data-brand>Zeus</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#products">Products</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="disclosure.html">Disclosure</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Find it. Compare it. <br>Buy it from the store.</h1>
+      <p class="hero-text" data-tagline>Hand-picked deals for shoppers in Namibia</p>
+      <p class="hero-small">We do not sell anything ourselves. Every button takes you to the retailer's own website to check out.</p>
+    </section>
+
+    <!-- Search + sort -->
+    <section class="controls" aria-label="Search and filter products">
+      <div class="field">
+        <label for="search">Search products</label>
+        <input id="search" type="search" placeholder="Try &quot;earbuds&quot; or &quot;rain&quot;" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-low">Price: low to high</option>
+          <option value="price-high">Price: high to low</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Category buttons are created by app.js -->
+    <div class="categories" id="categories" role="group" aria-label="Categories"></div>
+
+    <!-- Results count (read aloud by screen readers when it changes) -->
+    <p class="result-count" id="result-count" aria-live="polite"></p>
+
+    <!-- Product cards are created by app.js -->
+    <section class="grid" id="products" aria-label="Products"></section>
+
+    <p class="empty" id="empty" hidden>
+      No products match that search. Try a different word, or choose "All".
+    </p>
+
+    <!-- Explainer -->
+    <section class="how" id="how-it-works">
+      <h2>How this site works</h2>
+      <p>We pick products we think are worth a look. When you press "View deal", you go to the
+         store's website. The store handles the price, payment and delivery, not us.</p>
+      <p>Prices and stock can change at any time, so always check the price on the store's page
+         before you buy. Delivery to Namibia varies by store, so check this at the store too.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong data-brand>Zeus</strong> is an affiliate website. We earn a commission from qualifying
+       purchases made through some links, at no extra cost to you.</p>
+    <p>
+      <a href="disclosure.html">Affiliate disclosure</a> &middot;
+      <a data-contact href="mailto:hello@example.com">Contact</a>
+    </p>
+    <p class="small">&copy; <span id="year"></span> <span data-brand>Zeus</span>. All product names belong to their owners.</p>
+  </footer>
+
+  <!-- Order matters: the data file first, then the code that uses it -->
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
